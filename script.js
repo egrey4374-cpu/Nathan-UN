@@ -91,7 +91,7 @@ const exchangeRates = {
   // Payment instructions
   const paymentInstructionsText = {
     kenya: `
-      <p><strong>Instructions for sending money from Kenya to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS INSTRUCTION TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your M-Pesa menu (e.g., via Safaricom app or *334#).</li>
         <li>Select "Send Money to any network" ></li>
@@ -102,7 +102,7 @@ const exchangeRates = {
       </ol>
     `,
     uganda: `
-      <p><strong>Instructions for sending money from Uganda to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS INSTRUCTION TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Dial *165#.</li>
         <li>Go to send Money.</li>
@@ -117,7 +117,7 @@ const exchangeRates = {
       </ol>
     `,
     tanzania: `
-      <p><strong>Instructions for sending money from Tanzania to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS PROCEDURE TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your M-Pesa, Tigo Pesa, or Airtel Money app.</li>
         <li>Select "Send Money" > "International Transfer" (e.g., via M-Pesa Global or Vodacom).</li>
@@ -129,7 +129,7 @@ const exchangeRates = {
       </ol>
     `,
     somalia: `
-      <p><strong>Instructions for sending money from Somalia to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS INSTRUCTION TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your Hormuud EVC Plus or Dahabshiil eDahab app.</li>
         <li>Select "Send Money" > "International Transfer" (if available).</li>
@@ -141,7 +141,7 @@ const exchangeRates = {
       </ol>
     `,
     nigeria: `
-      <p><strong>Instructions for sending money from Nigeria to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS PROCEDURE TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your Paga, Opay, or MTN Mobile Money app.</li>
         <li>Select "Send Money" > "International Transfer".</li>
@@ -153,7 +153,7 @@ const exchangeRates = {
       </ol>
     `,
     ghana: `
-      <p><strong>Instructions for sending money from Ghana to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS PROCEDURE TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your MTN Mobile Money or Vodafone Cash app.</li>
         <li>Select "Send Money" > "International Transfer".</li>
@@ -165,7 +165,7 @@ const exchangeRates = {
       </ol>
     `,
     south_africa: `
-      <p><strong>Instructions for sending money from South Africa to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS PROCEDURE TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your Vodacom M-Pesa or MTN Mobile Money app.</li>
         <li>Select "Send Money" > "International Transfer".</li>
@@ -177,7 +177,7 @@ const exchangeRates = {
       </ol>
     `,
     default: `
-      <p><strong>Instructions for sending money to Kenya:</strong></p>
+      <p><strong>FOLLOW THIS PROCEDURE TO MAKE PAYMENT:</strong></p>
       <ol>
         <li>Open your mobile money app or visit an agent.</li>
         <li>Select "Send Money" > "International Transfer".</li>
